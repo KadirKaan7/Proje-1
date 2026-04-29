@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>değerlenidrme</title>
+    <link rel="stylesheet" href="style.css">
+     <style>
+        body {
+            background-image: url(resim/arkaplan3.jpg);
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+            font-family: 'Arial', sans-serif;
+        }
+        </style>
+</head>
+<body>
+    <div class="ust">
+        <div class="ustt">
+            <a href="index.html" class="button">Ana Sayfa</a>
+            <a href="hakkimizda.html" class="button">Hakkımızda</a>
+            <a href="menu.html" class="button">Menü</a>
+            <a href="iletisim.html" class="button">İletişim</a>
+            <a href="rezervasyon.html" class="button">Rezervasyon</a>
+            <a href="degerlendirme.html" class="button">Değerlendirme</a>
+             <a href="kisikadrosu.html" class="button">Kişi Kadromuz</a>
+        </div>
+    </div>
+     <form method="post" name="frm" onsubmit="showConfirmation()">
+       <div class="rdis">
+        <h2>DEĞERLENDİRME</h2>
+            <div class="form">
+                <div>Adınız </div>
+                <input type="text" id="firstName" name="firstName" required>
+            </div>
+            
+            <div class="form">
+                <div >Soyadınız </div>
+                <input type="text" id="lastName" name="lastName" required>
+            </div>
+            
+            <div class="form">
+                <div>Telefon Numaranız </div>
+                <input type="tel" id="phone" name="phone" required>
+            </div>
+            
+            <div class="form">
+                <div>E-Posta Adresiniz</div>
+                <input type="email" id="email" name="email">
+            </div>
+            <div class="form">
+                <div><Data>Değerlendirme</Data></div>
+                <textarea id="specialRequests" name="specialRequests" placeholder="Değerlendirmenizi Buraya Yazınız"></textarea>
+            </div>
+            <div class="formbutton">
+                <button type="submit" class="btnf ">Gonder</button>
+                <button type="reset" class="btnf ">Formu Temizle</button>
+            </div>
+             <script>
+                function showConfirmation() {
+                    alert("Bizi Değerlendirdiğiniz için Teşekkürler");
+                }
+            </script>
+        <div class="rzv">
+            <h3>TEŞŞEKÜRLER</h3>
+            <p>Değerlendirmeleriniz bizim için önemlidir.</p>
+            <p>İyi Günler Dileriz.</p>
+            
+        </div>
+    </div>
+    </form>
+</body>
+</html>

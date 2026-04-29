@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>rezarvasyon</title>
+    <link rel="stylesheet" href="style.css">
+     <style>
+        body {
+            background-image: url(resim/arkaplan3.jpg);
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+            font-family: 'Arial', sans-serif;
+        }
+        </style>
+</head>
+<body>
+    <div class="ust">
+        <div class="ustt">
+            <a href="index.html" class="button">Ana Sayfa</a>
+            <a href="hakkimizda.html" class="button">Hakkımızda</a>
+            <a href="menu.html" class="button">Menü</a>
+            <a href="iletisim.html" class="button">İletişim</a>
+            <a href="rezervasyon.html" class="button">Rezervasyon</a>
+            <a href="degerlendirme.html" class="button">Değerlendirme</a>
+             <a href="kisikadrosu.html" class="button">Kişi Kadromuz</a>
+        </div>
+    </div>
+     <form method="post" name="frm" onsubmit="showConfirmation()">
+       <div class="rdis">
+        <h2>Rezervasyon Yap</h2>
+        
+       
+            <div class="form">
+                <div>Adınız </div>
+                <input type="text" id="firstName" name="firstName" required>
+            </div>
+            
+            <div class="form">
+                <div >Soyadınız </div>
+                <input type="text" id="lastName" name="lastName" required>
+            </div>
+            
+            <div class="form">
+                <div>Telefon Numaranız </div>
+                <input type="tel" id="phone" name="phone" required>
+            </div>
+            
+            <div class="form">
+                <div>E-Posta Adresiniz</div>
+                <input type="email" id="email" name="email">
+            </div>
+            
+            <div class="form">
+                <div>Rezervasyon Tarihi </div>
+                <input type="date" id="reservationDate" name="reservationDate" required>
+            </div>
+            
+            <div class="form">
+                <div >Rezervasyon Saati </div>
+                <input type="time" id="reservationTime" name="reservationTime" required>
+            </div>
+            
+            <div class="form">
+                <div>Kişi Sayısı </div>
+                <select id="guestCount" name="guestCount" required>
+                    <option value="">Seçiniz</option>
+                    <option value="1">1 Kişi</option>
+                    <option value="2">2 Kişi</option>
+                    <option value="3">3 Kişi</option>
+                    <option value="4">4 Kişi</option>
+                    <option value="5">5 Kişi</option>
+                    <option value="6">6 Kişi</option>
+                    <option value="7">7 Kişi</option>
+                    <option value="8">8 Kişi</option>
+                    <option value="9">9 Kişi</option>
+                    <option value="10+">10+ Kişi</option>
+                </select>
+            </div>
+            
+
+            
+            <div class="form">
+                <div>İstekler</div>
+                <textarea id="specialRequests" name="specialRequests" placeholder="Ne İstediğnizi Detaylıca Yazınız"></textarea>
+            </div>
+            <div class="formbutton">
+                <button type="submit" class="btnf ">Rezervasyonu Gönder</button>
+                <button type="reset" class="btnf ">Formu Temizle</button>
+            </div>
+            <script>
+                function showConfirmation() {
+                    alert("Rezervasyonunuz tamamlandı!");
+                }
+            </script>
+        <div class="rzv">
+            <h3>Rezervasyon Bilgileri</h3>
+            <p>Rezervasyonlarınız için bizi arayabilirsiniz: +90 212 555 12 34</p>
+            <p>Rezervasyonlar en fazla 1 ay önceden alınabilir.</p>
+            <p>Lütfen 24 saat öncesinden iptal ediniz.</p>
+        </div>
+    </div>
+    </form>
+</body>
+</html>

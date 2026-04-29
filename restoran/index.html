@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restoranımız</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+    body{
+        margin: 0;
+        position: relative;
+        z-index: 2;
+
+        background-image: url(resim/arkaplan3.jpg);
+        background-size: cover;      
+        background-position: center;  
+        background-repeat: no-repeat; 
+        background-attachment: fixed;
+        }
+    html::before {
+        content: "";
+        position: fixed;
+        inset: 0;
+        background: rgba(0, 0, 0, 0.35); 
+        z-index: 0;
+        pointer-events: none; 
+    }
+    </style>
+</head>
+<body>
+    <div class="ust">
+        <div class="ustt">
+            <a href="index.html" class="button">Ana Sayfa</a>
+            <a href="hakkimizda.html" class="button">Hakkımızda</a>
+            <a href="menu.html" class="button">Menü</a>
+            <a href="iletisim.html" class="button">İletişim</a>
+            <a href="rezervasyon.html" class="button">Rezervasyon</a>
+            <a href="degerlendirme.html" class="button">Değerlendirme</a>
+            <a href="kisikadrosu.html" class="button">Kişi Kadromuz</a>
+        </div>
+    </div>
+
+    <div class="orta">
+        <div class="yazı">
+            <h1>Restoranımıza Hoş Geldiniz</h1>
+            <p>Lezzetli yemeklerimiz ve sıcak atmosferiyle size unutulmaz bir deneyim sunuyoruz.</p>
+        </div>
+        <div>
+            <h2 class="kampanya">Kampanyalı Menüler</h2>
+            <div class="kartlar">
+                <div class="kart">
+                <div class="resim">
+                    <img src="resim/kebapm.jpg" >
+                </div>
+                <div class="resimy">
+                    <a href="kebap.html" class="link">Kebap Menü</a>
+                    <p class="fiyat">₺300</p>
+                </div>
+            </div>
+                <div class="kart">
+                <div class="resim">
+                    <img src="resim/kanatm.png" >
+                </div>
+                <div class="resimy">
+                    <a href="kanatm.html" class="link">Kanat Menü</a>
+                    <p class="fiyat">₺350</p>
+                </div>
+            </div>
+                <div class="kart">
+                <div class="resim">
+                    <img src="resim/tavukm.png">
+                </div>
+                <div class="resimy">
+                    <a href="tavukm.html" class="link">Tavuk Şiş Menü</a>
+                    <p class="fiyat">₺300</p>
+                </div>
+            </div>
+            </div>
+        </div>
+    </div>
+    <div class="aciklamai">
+        <h2>Yavuz Restorana Hoş Geldiniz</h2>
+        <p> Geleneksel lezzetleri modern dokunuşlarla buluşturuyor,
+            her tabağımızda kalite ve özeni hissedebileceğiniz
+            eşsiz bir deneyim sunuyoruz.</p>
+    </div>
+</body>
+</html>
